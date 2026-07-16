@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Icon
+.Spotlight-V100
+.Trashes
+
+# Editor detritus
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Build noise
+*.log
+*.tmp
+*.bak
+
+# Private working files that should never live in a public repo
+# (users may customize these locally without committing)
+/library/
+private/
+scratch/
+
+# Personal library files, in case someone drops them here by mistake.
+# These belong on the user's machine, not in this repo.
+voice-rules.md
+protected-phrases.md
+brand-style.md
+story-patterns.md
+stat-library.md
+testimonial-library.md
+qa-answers-library.md
+
+# ...unless they are inside templates/, which is where the blank versions live.
+!templates/voice-rules.md
+!templates/protected-phrases.md
+!templates/brand-style.md
+!templates/story-patterns.md
